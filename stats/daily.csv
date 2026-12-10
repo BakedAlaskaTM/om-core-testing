@@ -149,7 +149,7 @@ date,views,unique_visitors_daily,views_status,clones,unique_cloners_daily,clones
 2026-11-23,,,unrecoverable,,,unrecoverable,,,,,,0
 2026-11-24,,,unrecoverable,,,unrecoverable,,,,,,0
 2026-11-25,,,unrecoverable,,,unrecoverable,,,,,,0
-2026-11-26,,,pending,,,pending,,,,,,0
+2026-11-26,,,unrecoverable,,,unrecoverable,,,,,,0
 2026-11-27,,,pending,,,pending,,,,,,0
 2026-11-28,,,pending,,,pending,,,,,,0
 2026-11-29,,,pending,,,pending,,,,,,0
@@ -163,3 +163,4 @@ date,views,unique_visitors_daily,views_status,clones,unique_cloners_daily,clones
 2026-12-07,,,pending,,,pending,,,,,,0
 2026-12-08,,,pending,,,pending,,,,,,0
 2026-12-09,,,pending,,,pending,,,,,,0
+2026-12-10,,,pending,,,pending,,,,,,0
